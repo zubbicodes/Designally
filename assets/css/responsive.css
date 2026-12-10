@@ -232,7 +232,9 @@
     font-size: 26px;
 }
 
-.heading h3 {
+.heading h3,
+.heading .eyebrow,
+.heading .section-kicker {
     font-size: 20px;
 }
 
@@ -252,7 +254,8 @@
     margin-bottom: 15px;
 }
 
-.weare .box h6 {
+.weare .box h6,
+.weare .box .service-title {
     font-size: 12px;
     margin: 0;
 }
@@ -260,7 +263,8 @@
     margin-top: 60px;
 }
 
-.our-interfaces h5 {
+.our-interfaces h5,
+.our-interfaces .section-kicker {
     font-size: 16px;
 }
 
@@ -282,9 +286,11 @@
 
 .our-achivements .bg ul li img {
     height: 60px;
+    width: auto;
 }
 
-.our-achivements .bg ul li h4 {
+.our-achivements .bg ul li h4,
+.our-achivements .bg ul li .stat-label {
     font-size: 12px;
     margin: 2px 0;
 }
@@ -392,7 +398,8 @@ img.port-txt {
     max-width: 24%;
 }
 
-.get-consultancy h5 {font-size: 23px;margin-bottom: 10px;text-align: center;}
+.get-consultancy h5,
+.get-consultancy .consultancy-heading {font-size: 23px;margin-bottom: 10px;text-align: center;}
 
 .get-consultancy:before {
     width: 100%;
@@ -734,7 +741,8 @@ nav.main-menu.navbar {
     margin: 0 0 20px;
 }
 
-.slick-slide figcaption .tag h4 {
+.slick-slide figcaption .tag h4,
+.slick-slide figcaption .tag .avatar-initial {
     margin: 0;
 }
 
@@ -793,7 +801,8 @@ footer .ftr-social li a i {
 }
 }
 @media only screen and (max-width: 1024px){
-    .get-consultancy h5 {
+    .get-consultancy h5,
+    .get-consultancy .consultancy-heading {
     font-size: 26px;
 }
 .get-consultancy p a {
@@ -859,7 +868,8 @@ header ul li a {
 .pack h2 sup {
     font-size: 25px;
 }
-.get-consultancy h5 {
+.get-consultancy h5,
+.get-consultancy .consultancy-heading {
     font-size: 19px;
 }
 .get-consultancy p a {
@@ -896,7 +906,9 @@ header .logo {
 .heading h2 {
     font-size: 18px;
 }
-.heading h3 {
+.heading h3,
+.heading .eyebrow,
+.heading .section-kicker {
     font-size: 18px;
 }
 .fill-out .contact-work p {

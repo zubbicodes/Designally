@@ -135,8 +135,6 @@ section.single-pf .h2x+p{color: #818181;
     font-size: 30px;
     margin: 0 0 10px;
     text-align: left;}
-.h2x.pp-title::last-word{color: red;}
-.h2x.pp-title{}
 .popupform .custom-form .h2x span{font-size: 33px;
     color: #d86fae;
     font-weight: 700;

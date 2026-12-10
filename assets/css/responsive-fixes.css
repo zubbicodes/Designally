@@ -22,13 +22,37 @@ iframe { max-width: 100%; }
   .get-consultancy .row > .col-sm-4:nth-child(1) { flex: 0 0 30%; max-width: 30%; }
   .get-consultancy .row > .col-sm-4:nth-child(2) { flex: 0 0 46%; max-width: 46%; }
   .get-consultancy .row > .col-sm-4:nth-child(3) { flex: 0 0 24%; max-width: 24%; }
-  .get-consultancy h5 { font-size: 28px; }
+  .get-consultancy h5, .get-consultancy .consultancy-heading { font-size: 28px; }
 }
 @media (min-width: 992px) and (max-width: 1199px) {
   .get-consultancy .row > .col-sm-4 { flex: 0 0 100%; max-width: 100%; margin-bottom: 16px; }
-  .get-consultancy h5 { text-align: center; }
+  .get-consultancy h5, .get-consultancy .consultancy-heading { text-align: center; }
 }
 p, address, .privacy li { overflow-wrap: anywhere; }
+button.btn-gradient {
+  border: 0;
+  font: inherit;
+  cursor: pointer;
+}
+header ul li.get-quote button.btn-gradient {
+  color: #fff;
+  font-size: 13px;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+header .menu > li > button.nav-link {
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.menu-bottom {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
 header .brand-text, .ftr-sec .brand-text {
   display: inline-block;
   color: #fff;
@@ -128,7 +152,8 @@ header .logo { width: 270px; max-width: 100%; height: auto; }
   .menu-open .menu-bottom { position: fixed; right: 20px; top: 20px; }
   header .menu { display: block; width: 100%; padding: 0; margin: 0; opacity: 1; }
   header .menu > li { display: block !important; width: 100%; margin: 0; padding: 0; text-align: left; border-bottom: 1px solid #ffffff40; }
-  header .menu li a { display: block; padding: 12px 8px; font-size: 16px !important; color: white !important; white-space: normal; min-height: 44px; }
+  header .menu li a,
+  header .menu li button { display: block; width: 100%; padding: 12px 8px; font-size: 16px !important; color: white !important; white-space: normal; min-height: 48px; text-align: left; }
   header .menu li a:before { display: none; }
   header .dropdown-menu { display: none !important; position: static !important; transform: none !important; width: 100%; min-width: 0; height: auto; padding: 0 8px; background: #ffffff15; box-shadow: none; overflow: visible; }
   header .dropdown-menu.show { display: block !important; height: auto; }
@@ -149,6 +174,56 @@ header .logo { width: 270px; max-width: 100%; height: auto; }
   .advance-combo-pack.web-comb ul { width: 100%; }
 }
 
+.eyebrow,
+.section-kicker,
+.stat-label,
+.promo-tag,
+.service-title,
+.consultancy-heading {
+  margin-top: 0;
+}
+
+.whatsapp-icon {
+  align-items: center;
+  background: #4fba5a;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 1px 4px #0004;
+  color: #fff;
+  display: inline-flex;
+  font-size: 31px;
+  height: 50px;
+  justify-content: center;
+  width: 50px;
+}
+
+.owl-dots .owl-dot {
+  align-items: center;
+  display: inline-flex;
+  justify-content: center;
+  height: 24px !important;
+  margin: 0 4px;
+  min-height: 24px;
+  min-width: 24px;
+  width: 24px !important;
+}
+
+.pack .head > img {
+  height: 56px !important;
+  width: auto !important;
+}
+
+section.single-pf > .container > .row > p {
+  color: #666;
+}
+
+.policy .policy-heading {
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.2;
+  margin-bottom: .5rem;
+}
+
 @media (min-width: 768px) and (max-width: 991px) {
   .our-pricing .row > .col-sm-4, .our-pricing .row > .col-md-4 { flex: 0 0 50%; max-width: 50%; }
   .weare .col-sm-3 { flex: 0 0 50%; max-width: 50%; }
@@ -157,7 +232,8 @@ header .logo { width: 270px; max-width: 100%; height: auto; }
   .heading h3 { font-size: 23px; }
   .bundle-img { display: none; }
   .get-consultancy .row > .col-sm-4 { flex: 0 0 100%; max-width: 100%; margin-bottom: 16px; }
-  .get-consultancy h5 { font-size: 24px; }
+  .get-consultancy h5, .get-consultancy .consultancy-heading { font-size: 24px; }
+
   .get-consultancy p a { font-size: 18px; }
 }
 

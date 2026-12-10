@@ -15,8 +15,39 @@ document.addEventListener('click', function (event) {
         return;
     }
 
+    if (window.DesignallyChat && typeof window.DesignallyChat.open === 'function') {
+        window.DesignallyChat.open();
+        return;
+    }
+
     window.location.href = '/contact-us.html';
 }, true);
+
+/* Owl Carousel marks its focusable arrow buttons as presentational. */
+(function ($) {
+    if (!$) {
+        return;
+    }
+
+    function labelCarouselControls(carousel) {
+        $(carousel).find('.owl-prev')
+            .removeAttr('role')
+            .attr('aria-label', 'Previous slide');
+        $(carousel).find('.owl-next')
+            .removeAttr('role')
+            .attr('aria-label', 'Next slide');
+    }
+
+    $('.owl-carousel').on('initialized.owl.carousel refreshed.owl.carousel', function () {
+        labelCarouselControls(this);
+    });
+
+    $(function () {
+        $('.owl-carousel').each(function () {
+            labelCarouselControls(this);
+        });
+    });
+})(window.jQuery);
 
 
 $(document).ready(function(){

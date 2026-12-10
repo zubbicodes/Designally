@@ -350,7 +350,8 @@ footer {
     position: relative;
 }
 
-.get-consultancy h5 {
+.get-consultancy h5,
+.get-consultancy .consultancy-heading {
     font-size: 30px;
     color: white;
     margin: 0;
@@ -466,7 +467,9 @@ footer .ftr-sec ul.ftr-social li a {
     position: relative;
 }
 
-.heading h3 {
+.heading h3,
+.heading .eyebrow,
+.heading .section-kicker {
     margin: 0;
     font-size: 26px;
     color: #404040;
@@ -519,11 +522,13 @@ footer .ftr-sec ul.ftr-social li a {
     background: linear-gradient( 45deg, #002c69 0%, #9ba3b3 100%);
 }
 
-.weare .box:hover h6 {
+.weare .box:hover h6,
+.weare .box:hover .service-title {
     color: white;
 }
 
-.weare .box h6 {
+.weare .box h6,
+.weare .box .service-title {
     /*
 transition: .5s all;
 */
@@ -595,14 +600,13 @@ transition: .5s all;
 }
 
 .our-interfaces {
-    background: url("../images/our-interfaces-bg.png") no-repeat white;
+    background: white;
     background-position: right center;
     overflow: hidden;
 }
 
 .our-interfaces .image:after {
-    content: '';
-    background: url("../images/web.png") no-repeat;
+    content: none;
     height: 134px;
     width: 192px;
     position: absolute;
@@ -634,7 +638,8 @@ transition: .5s all;
     width: 100px;
 }
 
-.our-interfaces h5 {
+.our-interfaces h5,
+.our-interfaces .section-kicker {
     color: #7818db;
     font-size: 22px;
     font-weight: 700;
@@ -680,7 +685,8 @@ transition: .5s all;
     display: inline-block;
 }
 
-.our-achivements .bg ul li h4 {
+.our-achivements .bg ul li h4,
+.our-achivements .bg ul li .stat-label {
     font-size: 15px;
     color: white;
     font-weight: 400;
@@ -1464,7 +1470,8 @@ header ul li .submenu ul {
     z-index: 9;
 }
 
-.our-banner.inner-banner .caption h3 {
+.our-banner.inner-banner .caption h3,
+.our-banner.inner-banner .caption .section-kicker {
     margin: 0;
     font-size: 37px;
 }
@@ -1617,11 +1624,10 @@ section.expert .container {
 }
 
 .all-software:after {
-    content: '';
+    content: none;
     position: absolute;
     right: -100px;
     top: 0;
-    background: url("../images/all-software-bg.png")no-repeat;
     height: 100%;
     width: 1065px;
 }
@@ -1770,7 +1776,8 @@ section.expert .container {
     position: relative;
 }
 
-.our-banner.inner-banner .caption h5 {
+.our-banner.inner-banner .caption h5,
+.our-banner.inner-banner .caption .banner-label {
     color: #ffffff7a;
     text-transform: uppercase;
     position: absolute;
@@ -1792,7 +1799,7 @@ section.expert .container {
 }
 
 .slider-nav-thumbnails .slick-slide.slick-current p {
-    background: #e74028;
+    background: #bd2d1b;
     color: white;
 }
 
@@ -1838,7 +1845,8 @@ section.expert .container {
     width: 100%;
 }
 
-.slick-slide figcaption .tag h4 {
+.slick-slide figcaption .tag h4,
+.slick-slide figcaption .tag .avatar-initial {
     background: #e74028;
     color: white;
     height: 47px;
@@ -1900,7 +1908,8 @@ section.expert .container {
     color: white;
 }
 
-.slider-nav-thumbnails .slick-slide h4 {
+.slider-nav-thumbnails .slick-slide h4,
+.slider-nav-thumbnails .slick-slide .avatar-initial {
     height: 47px;
     width: 47px;
     background: #e74028;
@@ -2104,7 +2113,8 @@ section.expert .container {
     display: block;
 }
 
-.ad-pack h5 {
+.ad-pack h5,
+.ad-pack .promo-tag {
     color: #ff0437;
     font-weight: 800;
 }
@@ -2185,7 +2195,7 @@ section.expert .container {
 
 .advance-combo-pack .container:after {
     content: '';
-    background: url("../images/combopackage-bg.png") no-repeat;
+    background: url("../images/combopackage-bg.avif") no-repeat;
     height: 780px;
     width: 100%;
     position: absolute;
@@ -2464,7 +2474,8 @@ section.expert .container {
     left: 20px;
 }
 
-.what-do figure figcaption h4 {
+.what-do figure figcaption h4,
+.what-do figure figcaption .service-card-title {
     color: white;
     font-size: 20px;
     margin: 0;
@@ -3064,12 +3075,6 @@ label.error {
     bottom: 140px;
     opacity: 1;
 }
-
-h2.pp-title::last-word {
-    color: red;
-}
-
-h2.pp-title {}
 
 .popupform .custom-form h2 span {
     font-size: 33px;
